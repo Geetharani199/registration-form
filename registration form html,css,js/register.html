@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | VtsIT</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="logo">Vts<span>IT</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="register.html" class="active btn-reg">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Registration Section -->
+    <div class="reg-body">
+        <div class="reg-container">
+            <!-- Left Side: Branding -->
+            <div class="reg-left">
+                <h1>Join the Future of Tech</h1>
+                <p>Create an account to access our premium enterprise solutions and manage your services.</p>
+                <ul class="reg-features">
+                    <li><i class="fas fa-check"></i> Free 14-day trial</li>
+                    <li><i class="fas fa-check"></i> No credit card required</li>
+                    <li><i class="fas fa-check"></i> 24/7 Expert Support</li>
+                </ul>
+            </div>
+
+            <!-- Right Side: Form -->
+            <div class="reg-right">
+                <div class="reg-header">
+                    <h2>Create Account</h2>
+                    <p>Get started with Vts IT today</p>
+                </div>
+
+                <!-- Decorative Social Buttons -->
+                <div class="social-buttons">
+                    <button class="btn-social">
+                        <i class="fab fa-google" style="color: #DB4437;"></i> Google
+                    </button>
+                    <button class="btn-social">
+                        <i class="fab fa-facebook-f" style="color: #4267B2;"></i> Facebook
+                    </button>
+                </div>
+
+                <div class="divider">
+                    <span>Or register with email</span>
+                </div>
+
+                <form id="form">
+                    <!-- Username -->
+                    <div class="form-group">
+                        <label for="username">Full Name</label>
+                        <input type="text" id="username" placeholder="e.g. John Doe">
+                        <small>Username is required</small>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="text" id="email" placeholder="e.g. john@company.com">
+                        <small>Email is invalid</small>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Create a strong password">
+                        <small>Password is required</small>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+                        <label for="check-password">Confirm Password</label>
+                        <input type="password" id="check-password" placeholder="Repeat your password">
+                        <small>Passwords do not match</small>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Create Account <i class="fas fa-arrow-right" style="margin-left: 5px;"></i></button>
+
+                    <div class="login-link">
+                        Already have an account? <a href="#">Log in here</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Vts IT Solutions. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Link to JavaScript (Ensure script.js is in the same folder) -->
+    <script src="script.js"></script>
+</body>
+</html>
